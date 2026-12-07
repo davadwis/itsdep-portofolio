@@ -17,7 +17,7 @@ const GitHubContributions = ({ lang, github }) => {
 
   useEffect(() => {
     const controller = new AbortController();
-    fetch("/.netlify/functions/github-contributions", { signal: controller.signal })
+    fetch("/api/github-contributions", { signal: controller.signal })
       .then((response) => {
         if (!response.ok) throw new Error("Request failed");
         return response.json();

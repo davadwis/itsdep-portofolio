@@ -15,7 +15,7 @@
   }
 }`;
 
-export default async (request) => {
+export default { async fetch(request) {
   if (request.method !== "GET") {
     return new Response(null, { status: 405, headers: { Allow: "GET" } });
   }
@@ -48,4 +48,4 @@ export default async (request) => {
   } catch {
     return Response.json({ error: "Contributions are unavailable" }, { status: 502 });
   }
-};
+} };
