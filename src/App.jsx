@@ -201,7 +201,7 @@ function App() {
         handleImageError={handleImageError}
       />
 
-      <div className="flex-1 bg-slate-900/50 relative">
+      <div className="flex-1 min-w-0 bg-slate-900/50 relative">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-emerald-500/5 rounded-full blur-[100px] pointer-events-none"></div>
         <div className="absolute bottom-0 left-10 w-[400px] h-[400px] bg-teal-500/5 rounded-full blur-[100px] pointer-events-none"></div>
 

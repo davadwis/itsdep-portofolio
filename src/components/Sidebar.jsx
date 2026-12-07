@@ -1,4 +1,5 @@
 import React from "react";
+import GitHubContributions from "./GitHubContributions";
 
 const Sidebar = ({ content, lang, setLang, isLoaded, handleImageError }) => {
   const handleShare = async () => {
@@ -183,6 +184,8 @@ const Sidebar = ({ content, lang, setLang, isLoaded, handleImageError }) => {
             </span>
           </div>
         </div>
+
+        <GitHubContributions lang={lang} github={content.personal.github} />
 
         <div className="mb-10">
           <h3 className="text-xs font-bold text-slate-500 mb-5 uppercase tracking-widest flex items-center gap-2">

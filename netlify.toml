@@ -1,0 +1,5 @@
+[dev]
+  framework = "#custom"
+  command = "npm run dev -- --port 4175 --strictPort"
+  targetPort = 4175
+  port = 8889
