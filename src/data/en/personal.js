@@ -1,15 +1,15 @@
 export const personal = {
   name: "Dava Dwi",
   fullName: "Muhamad Dava Dwi Saputra",
-  role: "IT Leader | Full Stack Developer",
+  role: "Full Stack & Web Developer",
   email: "davadwi123@gmail.com",
   linkedin: "linkedin.com/in/muhamaddava",
   whatsapp: "6285183323882",
   github: "github.com/davadwis",
   city: "Bekasi Regency, Indonesia",
-  yearsExp: "2+ Years",
+  yearsExp: "3 Years",
   headline: "Crafting solid systems for growing businesses.",
   summary:
-    "I am an IT Leader & Full Stack Developer focusing on backend architecture, API integrations, and operational efficiency. Experienced in leading teams and building digital solutions that deliver real impact to the company.",
+    "Full Stack & Web Developer and former IT Leader with experience building custom and Shopify-based web commerce, backend systems, and API integrations for inventory synchronization and customer communications.",
   cvFile: "/CV-Dava-EN.pdf",
 };

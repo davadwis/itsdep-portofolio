@@ -34,8 +34,10 @@ function App() {
     "@type": "CreativeWork",
     name: project.title,
     description: project.desc,
-    url: project.liveUrl || siteUrl,
-    image: `${siteUrl}${project.thumbnail.replace(/^\//, "")}`,
+    ...(project.liveUrl && { url: project.liveUrl }),
+    ...(project.thumbnail && {
+      image: `${siteUrl}${project.thumbnail.replace(/^\//, "")}`,
+    }),
   }));
   const structuredData = {
     "@context": "https://schema.org",
@@ -174,7 +176,7 @@ function App() {
         <meta property="og:image:type" content="image/png" />
         <meta
           property="og:image:alt"
-          content="Dava Dwi - IT Leader and Full Stack Developer Portfolio"
+          content="Dava Dwi - Full Stack and Web Developer Portfolio"
         />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />

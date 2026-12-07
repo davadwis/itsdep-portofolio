@@ -159,17 +159,17 @@ const ProjectGrid = ({ content }) => {
           >
             <div className="absolute top-0 right-0 -mt-4 -mr-4 w-24 h-24 bg-emerald-500/10 rounded-full blur-2xl group-hover:bg-emerald-500/20 transition-all duration-500"></div>
 
-            <div className="relative z-10 mb-5 overflow-hidden rounded-2xl border border-slate-700/60 bg-slate-900/70">
+            {proj.thumbnail && <div className="relative z-10 mb-5 overflow-hidden rounded-2xl border border-slate-700/60 bg-slate-900/70">
               <img
                 src={proj.thumbnail || getFallbackImage(proj.title)}
                 alt={proj.title}
                 loading="lazy"
-                className="w-full h-44 md:h-52 object-cover transition-transform duration-500 group-hover:scale-105"
+                className={`w-full h-44 md:h-52 ${proj.thumbnailFit === "contain" ? "object-contain p-4" : "object-cover"} transition-transform duration-500 group-hover:scale-105`}
                 onError={(e) => {
                   e.currentTarget.src = getFallbackImage(proj.title);
                 }}
               />
-            </div>
+            </div>}
 
             <div className="mb-3 relative z-10">
               <span
@@ -196,11 +196,11 @@ const ProjectGrid = ({ content }) => {
                 >
                   {content.nav.visitProject}
                 </a>
-              ) : (
+              ) : proj.thumbnail && proj.thumbnailFit !== "contain" ? (
                 <span className="inline-flex items-center justify-center px-4 py-2 rounded-full text-xs font-semibold tracking-wide text-slate-300 border border-slate-600 bg-slate-700/40">
                   {content.nav.screenshotOnly}
                 </span>
-              )}
+              ) : null}
 
               {proj.sourceUrl ? (
                 <a
